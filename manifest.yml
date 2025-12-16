@@ -1,0 +1,24 @@
+modules:
+  jira:issuePanel:
+    - key: rt1-issue-panel
+      function: main
+      title: RT-1 Panel
+      description: Shows attributes of selected Computer item
+app:
+  id: pending-app-id
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+external:
+  fetch:
+    backend:
+      - "https://api.restful-api.dev"
+  egress:
+    destinations:
+      - "https://api.restful-api.dev"
+functions:
+  - key: main
+    handler: src/index.run
+  - key: resolver
+    handler: src/resolver.fetchComputer

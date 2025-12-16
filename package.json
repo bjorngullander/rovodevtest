@@ -1,0 +1,15 @@
+{
+  "name": "rt1-forge-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Forge app for epic RT-1: show attributes of Computer item on Jira issue panel",
+  "scripts": {
+    "build": "echo 'Forge builds during deploy'",
+    "lint": "echo 'add linter if needed'",
+    "start": "echo 'use forge tunnel'"
+  },
+  "dependencies": {
+    "@forge/api": "^3.0.0",
+    "@forge/ui": "^1.12.0"
+  }
+}
